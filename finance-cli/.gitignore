@@ -1,0 +1,31 @@
+# AI 工具本地配置
+.claude/settings.local.json
+.cursor/
+.aider*
+.continue/
+.cody/
+
+# 密钥和凭证
+*.pem
+*.key
+credentials.json
+.npmrc
+.aws/
+.ssh/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# 本地记账数据（含个人消费记录，不提交）
+expenses.db
+expenses.db-journal
+*.db-journal
+
+# Trae 计划文档
+.trae/
