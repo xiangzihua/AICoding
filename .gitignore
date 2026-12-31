@@ -27,6 +27,23 @@ yarn-error.log*
 
 # 本地配置文件
 *.local
+
+
+
+# AI 工具本地配置
 claude_deepseek/.claude/settings.local.json
 # 忽略.claudeignore
 claude_deepseek/.claudeignore
+.claude/settings.local.json
+.cursor/
+.aider*
+.continue/
+.cody/
+
+# 密钥和凭证
+*.pem
+*.key
+credentials.json
+.npmrc
+.aws/
+.ssh/
